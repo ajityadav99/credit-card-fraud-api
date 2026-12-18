@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+.pytest_cache/
+*.egg-info/
+
+# Secrets / local config - never commit
+.env
+.env.*
+*.pem
+*.key
+secrets*
+credentials*
+
+# Trained artifacts (rebuilt by `python -m src.train`)
+models/*.joblib
+
+# OS / editor
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+
+# Downloaded data (fetched by src/download_data.py)
+data/raw/
